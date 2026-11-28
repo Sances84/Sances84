@@ -13,3 +13,4 @@ Uploading C++ programs and fun programmer stuff sometimes.<br>
 1. What about proprietary software source codes and some proprietary/personal thingies? Answer: You shall not pass!<br>
 2. Who learn you in C# unity game engine programming? Answer: Listing Unity Game Engine documentation around and visual studio IntelliSense thingy<br>
 3. What is your problem in multiplayer luanti gaming? Answer: Do not question me about this, i am had got scandal and ban by reason which it's isn't true at end of july of 2026 so not wanna to say! By it, i stepped down and hated it's that game's community. For luanti please talk to someone who knows this game, not me...
+4. Is your english is main language? No, my main language is Russian, and my second language, that i understand is English.
