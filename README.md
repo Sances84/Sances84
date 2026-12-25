@@ -8,6 +8,7 @@ Uploading C++ programs and fun programmer stuff sometimes.<br>
 ![](https://github.com/Sances84/github-stats/blob/generated/overview.svg)<br>
 ![](https://github.com/Sances84/github-stats/blob/generated/languages.svg)<br>
 (Note: some of code is private or AI generated like Javascript (public), GDScript and GDShader (private))
+Secret cipher please run in brainf##k interpreter about some secret: +[----->+++<]>++.[--->+<]>---.+[->+++<]>+.+++++.-----.-[--->+<]>-.---[----->++<]>.-------------.[--->+<]>--.--.++++[->+++<]>.--[--->+<]>-.+[->+++<]>+.---.+++.--[->+++<]>+.-[->+++<]>+.+[---->+<]>+++.---[->++++<]>-.+.+++[->+++<]>.----.++++++++++++.[->+++++<]>-.[->+++<]>+.++..++++++++++++.++++++.-------.++++++.[---->+<]>+++.+[----->+<]>+.-------------.++++++++++++.--------.--[--->+<]>-.---[->++++<]>.------------.-------.--[--->+<]>-.[---->+<]>+++.-[--->++<]>-.[--->+<]>---.[->+++<]>+.+++++++++++.+++++++.----.[--->+<]>-----.---[->++++<]>+.--.++++[->+++<]>.--[--->+<]>-.-[--->++<]>-.+++++.-[->+++++<]>-.---[->++++<]>-.----.--.--------.--[--->+<]>-.[-->+++++++<]>.----.-----------.++.++.[--->+<]>----.+[---->+<]>+++.---[->++++<]>-.----....
 
 ## Sances84's FAQ
 1. What about proprietary software source codes and some proprietary/personal thingies? Answer: You shall not pass!<br>
